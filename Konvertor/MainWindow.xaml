@@ -1,0 +1,35 @@
+﻿<Window x:Class="Konvertor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Konvertor"
+        mc:Ignorable="d"
+        Title="Конвертер длин" Height="450" Width="800">
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Margin="54,54,0,0" TextWrapping="Wrap" Text="Введите значение:" VerticalAlignment="Top"/>
+        <TextBox TextChanged="Button_Click" x:Name="First" HorizontalAlignment="Left" Margin="161,54,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,10,0,0" TextWrapping="Wrap" Text="Конвертер длин" VerticalAlignment="Top" FontWeight="Bold" FontSize="16"/>
+        <TextBlock HorizontalAlignment="Left" Margin="54,120,0,0" TextWrapping="Wrap" Text="Из:" VerticalAlignment="Top"/>
+        <ComboBox SelectionChanged="Button_Click" x:Name="From" HorizontalAlignment="Left" Margin="105,117,0,0" VerticalAlignment="Top" Width="120" >
+            <ComboBoxItem x:Name="Fmil" Content="Миллиметр"/>
+            <ComboBoxItem x:Name="Fsan" Content="Сантиметр"/>
+            <ComboBoxItem x:Name="Fmet" Content="Метр"/>
+            <ComboBoxItem x:Name="Fkil" Content="Километр"/>
+            <ComboBoxItem x:Name="Fdum" Content="Дюйм"/>
+            <ComboBoxItem x:Name="Ffut" Content="Фут"/>
+        </ComboBox>
+        <TextBlock HorizontalAlignment="Left" Margin="349,120,0,0" TextWrapping="Wrap" Text="В:" VerticalAlignment="Top"/>
+        <ComboBox SelectionChanged="Button_Click" x:Name="To" HorizontalAlignment="Left" Margin="400,117,0,0" VerticalAlignment="Top" Width="120" >
+            <ComboBoxItem x:Name="Tmil" Content="Миллиметр"/>
+            <ComboBoxItem x:Name="Tsan" Content="Сантиметр"/>
+            <ComboBoxItem x:Name="Tmet" Content="Метр"/>
+            <ComboBoxItem x:Name="Tkil" Content="Километр"/>
+            <ComboBoxItem x:Name="Tdum" Content="Дюйм"/>
+            <ComboBoxItem x:Name="Tfut" Content="Фут"/>
+        </ComboBox>
+        <Button Content="Конвертировать" HorizontalAlignment="Left" Margin="227,0,0,0" VerticalAlignment="Center" Height="41" Width="173" Click="Button_Click"/>
+        <TextBlock HorizontalAlignment="Left" Margin="54,293,0,0" TextWrapping="Wrap" Text="Результат:" VerticalAlignment="Top"/>
+        <TextBlock x:Name="resultnum" HorizontalAlignment="Left" Margin="176,293,0,0" TextWrapping="Wrap" Text="Введите число/единицу" VerticalAlignment="Top"/>
+    </Grid>
+</Window>
