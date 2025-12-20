@@ -18,6 +18,10 @@
             <ComboBoxItem x:Name="Fkil" Content="Километр"/>
             <ComboBoxItem x:Name="Fdum" Content="Дюйм"/>
             <ComboBoxItem x:Name="Ffut" Content="Фут"/>
+            
+            <ComboBoxItem x:Name="Fcel" Content="Цельсий"/>
+            <ComboBoxItem x:Name="Ffar" Content="Фаренгейт"/>
+            <ComboBoxItem x:Name="Fkel" Content="Кельвин"/>
         </ComboBox>
         <TextBlock HorizontalAlignment="Left" Margin="349,120,0,0" TextWrapping="Wrap" Text="В:" VerticalAlignment="Top"/>
         <ComboBox SelectionChanged="Button_Click" x:Name="To" HorizontalAlignment="Left" Margin="400,117,0,0" VerticalAlignment="Top" Width="120" >
@@ -27,9 +31,16 @@
             <ComboBoxItem x:Name="Tkil" Content="Километр"/>
             <ComboBoxItem x:Name="Tdum" Content="Дюйм"/>
             <ComboBoxItem x:Name="Tfut" Content="Фут"/>
+            
+            <ComboBoxItem x:Name="Tcel" Content="Цельсий"/>
+            <ComboBoxItem x:Name="Tfar" Content="Фаренгейт"/>
+            <ComboBoxItem x:Name="Tkel" Content="Кельвин"/>
         </ComboBox>
         <Button Content="Конвертировать" HorizontalAlignment="Left" Margin="227,0,0,0" VerticalAlignment="Center" Height="41" Width="173" Click="Button_Click"/>
         <TextBlock HorizontalAlignment="Left" Margin="54,293,0,0" TextWrapping="Wrap" Text="Результат:" VerticalAlignment="Top"/>
         <TextBlock x:Name="resultnum" HorizontalAlignment="Left" Margin="176,293,0,0" TextWrapping="Wrap" Text="Введите число/единицу" VerticalAlignment="Top"/>
+        <RadioButton x:Name="SwToDis" GroupName="sw" Content="Расстояние" Margin="374,51,289,333" Checked="SwToDis_Checked"/>
+        <RadioButton x:Name="SwToTem" GroupName="sw" Content="Температура" Margin="496,51,167,333" Checked="SwToTem_Checked"/>
+
     </Grid>
 </Window>
